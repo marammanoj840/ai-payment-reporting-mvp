@@ -1,0 +1,11 @@
+transaction_id,date,amount,merchant,status,category
+TXN001,2023-11-01,150.00,Amazon,Approved,Shopping
+TXN002,2023-11-02,50.00,Uber,Approved,Transport
+TXN003,2023-11-03,1200.00,Apple Store,Declined,Electronics
+TXN004,2023-11-04,30.00,Starbucks,Approved,Dining
+TXN005,2023-11-05,9.99,Netflix,Approved,Subscription
+TXN006,2023-11-06,200.00,Walmart,Approved,Groceries
+TXN007,2023-11-07,45.00,Gas Station,Approved,Transport
+TXN008,2023-11-08,500.00,Best Buy,Approved,Electronics
+TXN009,2023-11-09,12.50,McDonalds,Approved,Dining
+TXN010,2023-11-10,3000.00,Luxury Watch,Declined,Shopping
